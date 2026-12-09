@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build / empacotamento
+build/
+dist/
+*.spec.bak
+
+# Dados gerados localmente
+guardian.db
+*.db
+reports/
+*.pdf
+*.csv
+
+# Ambiente e editores
+.env
+.vscode/
+.idea/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
