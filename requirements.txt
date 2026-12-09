@@ -1,0 +1,4 @@
+scapy
+pandas
+fpdf2
+streamlit
