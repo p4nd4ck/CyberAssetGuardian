@@ -71,8 +71,8 @@ REMEDIATION_GUIDES = {
 }
 
 # --- CONFIGURAÇÃO DO TELEGRAM (OPCIONAL) ---
-TELEGRAM_TOKEN = ""       # Cole o Token do seu Bot se quiser usar alertas
-TELEGRAM_CHAT_ID = ""     # Cole o seu Chat ID aqui
+TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "")       # Cole o Token do seu Bot se quiser usar alertas
+TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "")     # Cole o seu Chat ID aqui
 
 DB_PATH = "guardian.db"
 
